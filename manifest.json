@@ -1,0 +1,18 @@
+{
+  "name": "SIP2RUN \u2014 Sip. Move. Repeat.",
+  "short_name": "SIP2RUN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "description": "Gamified drink log and running balance challenge.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
